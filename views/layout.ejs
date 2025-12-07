@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title><%= siteTitle %></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>WEB322 Study Hub</h1>
+        <p>Node.js • Express • Databases • Auth • Security</p>
+      </div>
+      <div class="topbar-actions">
+        <input
+          id="searchInput"
+          class="search-input"
+          type="search"
+          placeholder="Search topics, eg. sessions, bcrypt, HTTPS..."
+        />
+        <button id="themeToggle" class="btn">
+          🌙
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <h2>Classes</h2>
+      <ol id="classList">
+        <li data-class-id="overview"><a href="#overview">Overview</a></li>
+        <li data-class-id="1"><a href="#class-1">Class 1 – Intro & HTTP</a></li>
+        <li data-class-id="2"><a href="#class-2">Class 2 – Express Basics</a></li>
+        <li data-class-id="3"><a href="#class-3">Class 3 – Routing & Middleware</a></li>
+        <li data-class-id="4"><a href="#class-4">Class 4 – EJS Templates</a></li>
+        <li data-class-id="5"><a href="#class-5">Class 5 – Forms & Validation</a></li>
+        <li data-class-id="6"><a href="#class-6">Class 6 – Layouts & Partials</a></li>
+        <li data-class-id="7"><a href="#class-7">Class 7 – Data Persistence Intro</a></li>
+        <li data-class-id="8"><a href="#class-8">Class 8 – Sequelize Setup</a></li>
+        <li data-class-id="9"><a href="#class-9">Class 9 – Sequelize CRUD</a></li>
+        <li data-class-id="10"><a href="#class-10">Class 10 – Relations</a></li>
+        <li data-class-id="11"><a href="#class-11">Class 11 – Deployment</a></li>
+        <li data-class-id="12"><a href="#class-12">Class 12 – Express Patterns</a></li>
+        <li data-class-id="13"><a href="#class-13">Class 13 – NoSQL Concepts</a></li>
+        <li data-class-id="14"><a href="#class-14">Class 14 – MongoDB Atlas</a></li>
+        <li data-class-id="15"><a href="#class-15">Class 15 – Mongoose Models</a></li>
+        <li data-class-id="16"><a href="#class-16">Class 16 – Mongoose CRUD</a></li>
+        <li data-class-id="17"><a href="#class-17">Class 17 – Advanced Queries</a></li>
+        <li data-class-id="18"><a href="#class-18">Class 18 – Mixing SQL & NoSQL</a></li>
+        <li data-class-id="19"><a href="#class-19">Class 19 – Neon & pgAdmin</a></li>
+        <li data-class-id="20"><a href="#class-20">Class 20 – Sequelize + Neon</a></li>
+        <li data-class-id="21"><a href="#class-21">Class 21 – MongoDB Atlas & Mongoose</a></li>
+        <li data-class-id="22"><a href="#class-22">Class 22 – Company CRUD App</a></li>
+        <li data-class-id="23"><a href="#class-23">Class 23 – State & Hashing</a></li>
+        <li data-class-id="24"><a href="#class-24">Class 24 – Simple Twitter Clone</a></li>
+        <li data-class-id="25"><a href="#class-25">Class 25 – HTTPS & Helmet</a></li>
+        <li data-class-id="26"><a href="#class-26">Class 26 – Study Week</a></li>
+        <li data-class-id="27"><a href="#class-27">Class 27 – Practice Final</a></li>
+      </ol>
+
+      <div class="progress-box">
+        <h3>Your Progress</h3>
+        <p><span id="completedCount">0</span> / 27 classes completed</p>
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+        <button id="resetProgress" class="btn btn-small">Reset progress</button>
+      </div>
+    </nav>
+
+    <main class="content" id="mainContent">
+      <%- body %>
+    </main>
+  </div>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

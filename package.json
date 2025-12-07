@@ -1,0 +1,24 @@
+{
+  "name": "web322-hub",
+  "version": "1.0.0",
+  "description": "Full WEB322 study hub with notes, code examples, and practice test.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "web322",
+    "mongodb",
+    "sequelize",
+    "study"
+  ],
+  "author": "You + GPT-5.1 Thinking",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "ejs": "^3.1.10"
+  }
+}

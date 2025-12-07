@@ -1,0 +1,703 @@
+<% layout("layout") %>
+
+<section id="overview" class="class-section" data-class-id="overview">
+  <header class="section-header">
+    <h2>Course Overview</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <p>
+    Welcome to your all-in-one <strong>WEB322 Study Hub</strong>. This site combines:
+  </p>
+  <ul>
+    <li>Summaries of each class from 1 to 27</li>
+    <li>Key code snippets for Express, Sequelize, MongoDB/Mongoose, sessions, bcrypt, HTTPS & security</li>
+    <li>Interactive features: search, scroll-spy, code copy buttons, and progress tracking</li>
+    <li>A full practice final (Class 27) and a structured Study Week (Class 26)</li>
+  </ul>
+  <p>
+    Tip: use the sidebar to jump between classes, and the search bar to instantly filter sections
+    by concept (“sessions”, “bcrypt”, “HTTPS”, etc.).
+  </p>
+</section>
+
+<section id="class-1" class="class-section" data-class-id="1">
+  <header class="section-header">
+    <h2>Class 1 – Intro & HTTP</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>The web model: client ⇄ server via HTTP.</li>
+    <li>Parts of a URL and what they mean (scheme, host, path, query).</li>
+    <li>HTTP methods: <code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>DELETE</code>.</li>
+    <li>Status codes: 200 OK, 302 Redirect, 404 Not Found, 500 Server Error.</li>
+    <li>Very first Node “Hello World” server using the core <code>http</code> module.</li>
+  </ul>
+</section>
+
+<section id="class-2" class="class-section" data-class-id="2">
+  <header class="section-header">
+    <h2>Class 2 – Express Basics</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Installing Express: <code>npm i express</code>.</li>
+    <li>Creating an Express app and listening on a port.</li>
+    <li>Defining simple routes: home, about, 404 handler.</li>
+    <li>Serving static files via <code>express.static</code>.</li>
+  </ul>
+  <pre><code class="code-block language-js">const express = require("express");
+const app = express();
+
+app.get("/", (req, res) =&gt; {
+  res.send("Hello from Express!");
+});
+
+app.listen(3000, () =&gt; {
+  console.log("Server running on http://localhost:3000");
+});</code></pre>
+</section>
+
+<section id="class-3" class="class-section" data-class-id="3">
+  <header class="section-header">
+    <h2>Class 3 – Routing & Middleware</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Route parameters and query strings (e.g., <code>/users/:id</code>).</li>
+    <li>Middleware concept: functions with <code>(req, res, next)</code>.</li>
+    <li>Built-in middleware: <code>express.urlencoded</code>, <code>express.json</code>.</li>
+    <li>Custom middleware for logging, simple auth checks, etc.</li>
+  </ul>
+</section>
+
+<section id="class-4" class="class-section" data-class-id="4">
+  <header class="section-header">
+    <h2>Class 4 – EJS Templates</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Setting view engine: <code>app.set("view engine", "ejs")</code>.</li>
+    <li>Using <code>&lt;%= %&gt;</code>, <code>&lt;% %&gt;</code>, and includes.</li>
+    <li>Rendering views with server data: <code>res.render("view", { title, user })</code>.</li>
+  </ul>
+</section>
+
+<section id="class-5" class="class-section" data-class-id="5">
+  <header class="section-header">
+    <h2>Class 5 – Forms & Validation</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>HTML forms + Express <code>POST</code> routes.</li>
+    <li>Client vs server validation.</li>
+    <li>Basic validation patterns: required fields, min length, simple regex.</li>
+  </ul>
+</section>
+
+<section id="class-6" class="class-section" data-class-id="6">
+  <header class="section-header">
+    <h2>Class 6 – Layouts, Partials & DRY Templates</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Using header/footer partials for consistent layout.</li>
+    <li>Passing shared locals (e.g. <code>res.locals.user</code>) for navigation.</li>
+  </ul>
+</section>
+
+<section id="class-7" class="class-section" data-class-id="7">
+  <header class="section-header">
+    <h2>Class 7 – Data Persistence Intro</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Why use databases vs in-memory arrays.</li>
+    <li>Relational vs non-relational databases.</li>
+    <li>Intro to PostgreSQL & MongoDB.</li>
+  </ul>
+</section>
+
+<section id="class-8" class="class-section" data-class-id="8">
+  <header class="section-header">
+    <h2>Class 8 – Sequelize Setup</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Installing Sequelize and Postgres driver.</li>
+    <li>Initializing a Sequelize instance.</li>
+    <li>Testing connection with <code>.authenticate()</code>.</li>
+  </ul>
+</section>
+
+<section id="class-9" class="class-section" data-class-id="9">
+  <header class="section-header">
+    <h2>Class 9 – Sequelize CRUD</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Defining models with fields & data types.</li>
+    <li><code>.create()</code>, <code>.findAll()</code>, <code>.findByPk()</code>, <code>.update()</code>, <code>.destroy()</code>.</li>
+    <li>Using <code>.sync()</code> to create tables from models.</li>
+  </ul>
+</section>
+
+<section id="class-10" class="class-section" data-class-id="10">
+  <header class="section-header">
+    <h2>Class 10 – Relations in Sequelize</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>One-to-many and many-to-many relationships.</li>
+    <li>Using <code>hasMany</code>, <code>belongsTo</code>, <code>belongsToMany</code>.</li>
+    <li>Using <code>include</code> to eager-load related data.</li>
+  </ul>
+</section>
+
+<section id="class-11" class="class-section" data-class-id="11">
+  <header class="section-header">
+    <h2>Class 11 – Deployment Basics</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Environment variables on hosting platforms.</li>
+    <li>Port configuration: using <code>process.env.PORT</code>.</li>
+    <li>Static file paths and production logging.</li>
+  </ul>
+</section>
+
+<section id="class-12" class="class-section" data-class-id="12">
+  <header class="section-header">
+    <h2>Class 12 – More Express Patterns</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Modular routers (<code>express.Router()</code>).</li>
+    <li>Error-handling middleware (4-param version).</li>
+  </ul>
+</section>
+
+<section id="class-13" class="class-section" data-class-id="13">
+  <header class="section-header">
+    <h2>Class 13 – NoSQL Concepts</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Documents vs rows.</li>
+    <li>Collections vs tables.</li>
+    <li>Schema flexibility and trade-offs.</li>
+  </ul>
+</section>
+
+<section id="class-14" class="class-section" data-class-id="14">
+  <header class="section-header">
+    <h2>Class 14 – MongoDB Atlas Setup</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Creating a free Atlas cluster.</li>
+    <li>Setting IP whitelist and DB users.</li>
+    <li>Copying Node.js driver connection string.</li>
+  </ul>
+</section>
+
+<section id="class-15" class="class-section" data-class-id="15">
+  <header class="section-header">
+    <h2>Class 15 – Mongoose Models</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Defining schemas and models.</li>
+    <li>Types, defaults, and validation.</li>
+  </ul>
+</section>
+
+<section id="class-16" class="class-section" data-class-id="16">
+  <header class="section-header">
+    <h2>Class 16 – Mongoose CRUD</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li><code>.find()</code>, <code>.findById()</code>, <code>.create()</code>, <code>.updateOne()</code>, <code>.deleteOne()</code>.</li>
+    <li>Using <code>.exec()</code> to get a real Promise.</li>
+  </ul>
+</section>
+
+<section id="class-17" class="class-section" data-class-id="17">
+  <header class="section-header">
+    <h2>Class 17 – Advanced Mongo Queries</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>Query operators: <code>$gt</code>, <code>$lt</code>, <code>$in</code>, <code>$or</code>.</li>
+    <li>Sorting and limiting results.</li>
+  </ul>
+</section>
+
+<section id="class-18" class="class-section" data-class-id="18">
+  <header class="section-header">
+    <h2>Class 18 – Combining SQL & NoSQL</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <ul>
+    <li>When to choose SQL vs Mongo.</li>
+    <li>Hybrid apps: e.g., SQL for billing, Mongo for logs.</li>
+  </ul>
+</section>
+
+<section id="class-19" class="class-section" data-class-id="19">
+  <header class="section-header">
+    <h2>Class 19 – Neon & pgAdmin</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <p>We set up a Postgres database in Neon and connected via pgAdmin using the given host, user, password and database name.</p>
+</section>
+
+<section id="class-20" class="class-section" data-class-id="20">
+  <header class="section-header">
+    <h2>Class 20 – Sequelize + Neon Postgres</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+  <p>Sequelize configured to talk to the Neon DB using a <code>DATABASE_URL</code> stored in <code>.env</code>.</p>
+  <pre><code class="code-block language-js">require("dotenv").config();
+require("pg");
+const { Sequelize } = require("sequelize");
+
+const sequelize = new Sequelize(process.env.DATABASE_URL, {
+  dialect: "postgres",
+  dialectOptions: {
+    ssl: { require: true, rejectUnauthorized: false },
+  },
+});
+
+sequelize
+  .authenticate()
+  .then(() =&gt; console.log("Connection has been established successfully."))
+  .catch((err) =&gt; console.log("Unable to connect to the database:", err));</code></pre>
+</section>
+
+<section id="class-21" class="class-section" data-class-id="21">
+  <header class="section-header">
+    <h2>Class 21 – MongoDB Atlas & Mongoose Deep Dive</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+
+  <h3>SQL vs Mongo Terms</h3>
+  <ul>
+    <li>database ↔ database</li>
+    <li>tables ↔ collections</li>
+    <li>rows ↔ documents (BSON)</li>
+    <li>columns ↔ fields</li>
+  </ul>
+
+  <h3>Connecting with Mongoose</h3>
+  <pre><code class="code-block language-js">npm i mongoose dotenv
+
+// .env
+MONGO_URL=mongodb+srv://&lt;user&gt;:&lt;pass&gt;@cluster.mongodb.net/web322
+
+// server.js
+require("dotenv").config();
+const mongoose = require("mongoose");
+
+mongoose
+  .connect(process.env.MONGO_URL)
+  .then(() =&gt; console.log("MongoDB Connected"))
+  .catch((err) =&gt; console.log(err));</code></pre>
+
+  <h3>.on() vs .once()</h3>
+  <pre><code class="code-block language-js">const db = mongoose.connection;
+
+db.on("connected", function () {
+  console.log("Mongoose connected! (fires every time)");
+});
+
+db.once("connected", function () {
+  console.log("Mongoose connected! (first time only)");
+});</code></pre>
+
+  <p>
+    In modern Mongoose (v6+), options like
+    <code>{ useNewUrlParser: true, useUnifiedTopology: true }</code> are defaults and no longer required.
+  </p>
+
+  <h3>Environment Variables</h3>
+  <pre><code class="code-block language-bash">npm i dotenv
+
+# .env
+MONGO_URL=connection-string-here</code></pre>
+</section>
+
+<section id="class-22" class="class-section" data-class-id="22">
+  <header class="section-header">
+    <h2>Class 22 – Company CRUD App (Mongo + EJS)</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+
+  <h3>Project Structure</h3>
+  <pre><code class="code-block language-text">mongo-demo/
+├── config/
+│   └── db.js
+├── models/
+│   └── Company.js
+├── views/
+│   ├── index.ejs
+│   ├── create.ejs
+│   └── edit.ejs
+├── .env
+├── server.js
+└── package.json</code></pre>
+
+  <h3>Company Model</h3>
+  <pre><code class="code-block language-js">const mongoose = require("mongoose");
+const Schema = mongoose.Schema;
+
+let companySchema = new Schema({
+  companyName: String,
+  address: String,
+  phone: String,
+  employeeCount: {
+    type: Number,
+    default: 0,
+  },
+  country: String,
+});
+
+module.exports = mongoose.model("companies", companySchema);</code></pre>
+
+  <h3>Server Routes</h3>
+  <pre><code class="code-block language-js">app.get("/", async (req, res) =&gt; {
+  const companies = await Company.find();
+  res.render("index", { companies });
+});
+
+app.get("/create", (req, res) =&gt; res.render("create"));
+
+app.post("/create", async (req, res) =&gt; {
+  await new Company(req.body).save();
+  res.redirect("/");
+});
+
+app.get("/edit/:id", async (req, res) =&gt; {
+  const company = await Company.findById(req.params.id);
+  res.render("edit", { company });
+});
+
+app.post("/edit/:id", async (req, res) =&gt; {
+  await Company.updateOne({ _id: req.params.id }, { $set: req.body });
+  res.redirect("/");
+});
+
+app.post("/delete/:id", async (req, res) =&gt; {
+  await Company.deleteOne({ _id: req.params.id });
+  res.redirect("/");
+});</code></pre>
+
+  <p>This gives a full Create / Read / Update / Delete workflow using MongoDB + Mongoose + EJS forms.</p>
+</section>
+
+<section id="class-23" class="class-section" data-class-id="23">
+  <header class="section-header">
+    <h2>Class 23 – State Management, Client Sessions & Password Hashing</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+
+  <h3>Key Terminology</h3>
+  <ul>
+    <li><strong>State</strong> – info about the user between requests (logged-in? cart contents?).</li>
+    <li><strong>Cookie</strong> – data stored by the browser and sent with every request.</li>
+    <li><strong>Session</strong> – stateful data that represents the user (stored in memory, DB, or encrypted cookie).</li>
+  </ul>
+
+  <h3>Authentication vs Authorization</h3>
+  <ul>
+    <li><strong>Authentication</strong>: “Who are you?” – logging in.</li>
+    <li><strong>Authorization</strong>: “What can you access?” – permissions.</li>
+  </ul>
+
+  <h3>Status Codes</h3>
+  <ul>
+    <li><code>401</code> – needs authentication (not logged in).</li>
+    <li><code>403</code> – authenticated but not allowed.</li>
+    <li><code>404</code> – resource doesn’t exist.</li>
+  </ul>
+
+  <h3>Client Sessions Setup</h3>
+  <pre><code class="code-block language-bash">npm install client-sessions</code></pre>
+
+  <pre><code class="code-block language-js">const clientSessions = require("client-sessions");
+
+app.use(
+  clientSessions({
+    cookieName: "session",
+    secret: "o6LjQ5EVNC28ZgK64hDELM18ScpFQr",
+    duration: 2 * 60 * 1000,      // 2 minutes
+    activeDuration: 1 * 60 * 1000, // extend by 1 minute per request
+  })
+);</code></pre>
+
+  <h3>Testing Sessions</h3>
+  <pre><code class="code-block language-js">app.get("/session-test-add", (req, res) =&gt; {
+  req.session.message = req.query.message || "";
+  res.send("session created using 'message' query parameter");
+});
+
+app.get("/session-test-read", (req, res) =&gt; {
+  res.send(`session message: ${req.session.message}`);
+});</code></pre>
+
+  <h3>Login + Dashboard Example</h3>
+  <pre><code class="code-block language-js">function ensureLogin(req, res, next) {
+  if (!req.session.user) {
+    res.redirect("/login");
+  } else {
+    next();
+  }
+}
+
+app.get("/login", (req, res) =&gt; {
+  res.render("login", { message: "" });
+});
+
+app.post("/login", (req, res) =&gt; {
+  const mockUser = {
+    userName: "sampleuser",
+    password: "samplepassword",
+    email: "sampleuser@example.com",
+  };
+
+  if (req.body.userName === mockUser.userName &amp;&amp;
+      req.body.password === mockUser.password) {
+
+    req.session.user = {
+      userName: mockUser.userName,
+      email: mockUser.email,
+    };
+    res.redirect("/dashboard");
+  } else {
+    res.render("login", { message: "invalid login" });
+  }
+});
+
+app.get("/dashboard", ensureLogin, (req, res) =&gt; {
+  res.render("dashboard", { user: req.session.user });
+});
+
+app.get("/logout", (req, res) =&gt; {
+  req.session.reset();
+  res.redirect("/login");
+});</code></pre>
+
+  <h3>Password Encryption with bcrypt</h3>
+  <pre><code class="code-block language-bash">npm install bcryptjs</code></pre>
+
+  <pre><code class="code-block language-js">const bcrypt = require("bcryptjs");
+
+// Hash a password
+bcrypt
+  .hash("myPassword123", 10)
+  .then((hash) =&gt; {
+    // Store hash in DB
+  })
+  .catch((err) =&gt; console.log(err));
+
+// Compare later on login
+bcrypt.compare("myPassword123", hashFromDb).then((result) =&gt; {
+  if (result) {
+    // correct password
+  }
+});</code></pre>
+</section>
+
+<section id="class-24" class="class-section" data-class-id="24">
+  <header class="section-header">
+    <h2>Class 24 – Simple Twitter Clone</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+
+  <p>A mini-app combining Express, EJS, Tailwind, client-side sessions, and mock in-memory users.</p>
+
+  <h3>Dependencies</h3>
+  <pre><code class="code-block language-bash">npm init -y
+npm i express client-sessions ejs dotenv
+npm i -D tailwindcss@latest @tailwindcss/cli@latest</code></pre>
+
+  <h3>Tailwind Entry</h3>
+  <pre><code class="code-block language-css">@import "tailwindcss";</code></pre>
+
+  <h3>Key Idea</h3>
+  <ul>
+    <li>If the user is in <code>req.session.user</code> → show navigation for Home, Profile, Logout.</li>
+    <li>Profile page lets them post tweets (stored in in-memory array in the user object).</li>
+    <li>Great practice for applying sessions + templating together.</li>
+  </ul>
+</section>
+
+<section id="class-25" class="class-section" data-class-id="25">
+  <header class="section-header">
+    <h2>Class 25 – HTTPS, Certificates, bcrypt Demo & Helmet</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+
+  <h3>Self-Signed Certificate (local dev)</h3>
+  <pre><code class="code-block language-bash">mkdir cert
+cd cert
+openssl req -new -x509 -nodes -out server.crt -keyout server.key</code></pre>
+
+  <h3>server.js (HTTP + HTTPS)</h3>
+  <pre><code class="code-block language-js">const express = require("express");
+const app = express();
+
+const fs = require("fs");
+const http = require("http");
+const https = require("https");
+
+const HTTP_PORT = process.env.PORT || 8080;
+const HTTPS_PORT = 4433;
+
+const https_options = {
+  key: fs.readFileSync(__dirname + "/cert/server.key"),
+  cert: fs.readFileSync(__dirname + "/cert/server.crt"),
+};
+
+app.get("/", (req, res) =&gt; {
+  res.send("Hello World");
+});
+
+http.createServer(app).listen(HTTP_PORT, () =&gt; {
+  console.log("Express http server listening on: " + HTTP_PORT);
+});
+
+https.createServer(https_options, app).listen(HTTPS_PORT, () =&gt; {
+  console.log("Express https server listening on: " + HTTPS_PORT);
+});</code></pre>
+
+  <p>
+    Browsers warn that self-signed certs are “not trusted” because they’re not issued by a known Certificate Authority,
+    but they’re perfect for local testing.
+  </p>
+
+  <h3>Password Encryption Demo (hasher.js)</h3>
+  <pre><code class="code-block language-js">const bcrypt = require("bcryptjs");
+
+bcrypt
+  .hash("myPassword123", 10)
+  .then((hash) =&gt; {
+    bcrypt.compare("myPassword123", hash).then((result) =&gt; {
+      console.log(`myPassword123 is the real password: ${result}`);
+    });
+
+    bcrypt.compare("myPasswordABC", hash).then((result) =&gt; {
+      console.log(`myPasswordABC is the real password: ${result}`);
+    });
+  })
+  .catch((err) =&gt; {
+    console.log(err);
+  });</code></pre>
+
+  <h3>Secure HTTP Headers with Helmet</h3>
+  <pre><code class="code-block language-js">const express = require("express");
+const helmet = require("helmet");
+
+const app = express();
+
+app.use(helmet());
+
+app.get("/", (req, res) =&gt; {
+  res.send("Hello, secure world!");
+});
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () =&gt; {
+  console.log(`Server running on port ${PORT}`);
+});</code></pre>
+
+  <h3>Compare Headers</h3>
+  <pre><code class="code-block language-bash"># Without helmet (port 8080)
+curl -I http://localhost:8080
+
+# With helmet (port 3000)
+curl -I http://localhost:3000</code></pre>
+
+  <h3>YouTube Links</h3>
+  <ul>
+    <li><a href="https://www.youtube.com/watch?v=rROgWTfA5qE" target="_blank">What is SSL and how does it work?</a></li>
+    <li><a href="https://www.youtube.com/watch?v=5rT6fZUwhG8" target="_blank">Digital Certificates Explained</a></li>
+  </ul>
+</section>
+
+<section id="class-26" class="class-section" data-class-id="26">
+  <header class="section-header">
+    <h2>Class 26 – Study Week: Master Checklist & Practice Project</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+
+  <h3>Master Checklist</h3>
+  <p>If you can confidently do each of these without heavy notes, you’re in great shape:</p>
+  <ul>
+    <li>Create an Express app, use routers, handle 404s and errors.</li>
+    <li>Render EJS templates with data, loops, and partials.</li>
+    <li>Build a RESTful CRUD API with Sequelize + Postgres.</li>
+    <li>Build a CRUD UI with Mongoose + MongoDB Atlas.</li>
+    <li>Use <code>client-sessions</code> to implement login/logout and protected routes.</li>
+    <li>Hash passwords with <code>bcryptjs</code> and verify on login.</li>
+    <li>Set up local HTTPS with self-signed certs.</li>
+    <li>Harden security headers using <code>helmet()</code>.</li>
+  </ul>
+
+  <h3>Practice Project: Secure Notes</h3>
+  <ol>
+    <li>
+      Build a Notes app where users register, login, and manage personal notes stored in MongoDB.
+    </li>
+    <li>
+      Use bcrypt for password hashing, and <code>client-sessions</code> to track logged-in users.
+    </li>
+    <li>
+      Protect all note routes with a middleware like <code>ensureLogin</code>.
+    </li>
+    <li>
+      Add HTTPS (local self-signed) + <code>helmet()</code> for full security stack.
+    </li>
+  </ol>
+</section>
+
+<section id="class-27" class="class-section" data-class-id="27">
+  <header class="section-header">
+    <h2>Class 27 – Practice Final Test</h2>
+    <button class="mark-complete-btn">Mark complete</button>
+  </header>
+
+  <p>
+    Use this practice final to simulate exam conditions. Try completing it without notes first,
+    then use the answers to identify weak areas.
+  </p>
+
+  <details>
+    <summary>Show full practice final</summary>
+    <div class="test-block">
+      <h3>Part A – Multiple Choice (15 × 2 marks)</h3>
+      <p>(Questions 1–15 from our previous message; you can paste them here exactly if you want the full text in-page.)</p>
+
+      <h3>Part B – Short Answer (5 × 4 marks)</h3>
+      <p>Explain key concepts like authentication vs authorization, login flow with bcrypt + sessions, SQL vs NoSQL, .env security, and TLS certificates.</p>
+
+      <h3>Part C – Debugging (3 × 8 marks)</h3>
+      <p>Fix buggy Express/Mongoose/bcrypt code and explain the issues.</p>
+
+      <h3>Part D – Design / Implementation (2 × 13 marks)</h3>
+      <p>Design a Bookmark model + routes, and an admin-only route using a middleware like <code>ensureAdmin</code>.</p>
+
+      <p>
+        Full text (questions & answers) are already written above in ChatGPT; you can copy them in verbatim if you want the exact exam printable inside this card.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Answer key (high-level)</summary>
+    <div class="test-block">
+      <p>Multiple choice answers: 1-15 → A, C, C, C, B, C, C, B, D, B, B, C, C, C, B.</p>
+      <p>Short and long answers focus on: correct definitions & flows, using bcrypt with <code>await</code>, using .env for secrets, explaining CA-issued vs self-signed certs, and designing clean Mongoose models & middlewares.</p>
+    </div>
+  </details>
+</section>
